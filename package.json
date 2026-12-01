@@ -13,17 +13,17 @@
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/geist-mono": "^5.3.0",
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
-    "@lucide/vue": "^1.70.0",
-    "dompurify": "^3.4.17",
+    "@lucide/vue": "^1.85.0",
+    "dompurify": "^3.5.0",
     "highlight.js": "^11.12.0",
-    "marked": "^18.1.3",
-    "vue": "^3.5.45",
-    "vue-router": "^5.4.0"
+    "marked": "^18.4.0",
+    "vue": "^3.5.46",
+    "vue-router": "^5.6.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.4",
-    "@vitejs/plugin-vue": "^6.0.10",
-    "tailwindcss": "^4.3.4",
-    "vite": "^8.3.5"
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0"
   }
 }
