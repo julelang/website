@@ -5,6 +5,7 @@ const routes = [
   { path: '/downloads', name: 'downloads', component: () => import('./views/Downloads.vue'), meta: { title: 'Download Jule', desc: 'Download the latest Jule compiler release for Windows, macOS and Linux.' } },
   { path: '/downloads/:id', name: 'release', component: () => import('./views/Release.vue'), meta: { title: 'Release', desc: 'Files and release notes for this Jule release.' } },
   { path: '/future-of-jule', name: 'future', component: () => import('./views/FutureOfJule.vue'), meta: { title: 'Future of Jule', desc: 'Plans, priorities and the development approach for the Jule programming language.' } },
+  { path: '/ai-policy', name: 'aipolicy', component: () => import('./views/AIPolicy.vue'), meta: { title: 'AI Policy', desc: 'AI Policy of the Jule project.' } },
   { path: '/community', name: 'community', component: () => import('./views/Community.vue'), meta: { title: 'Community', desc: 'Join the Jule community on Discord and GitHub, and find ways to get involved.' } },
   { path: '/contribute', name: 'contribute', component: () => import('./views/Contribute.vue'), meta: { title: 'Contributing Guidelines', desc: 'How to contribute to the Jule project: ecosystem, proposals, documentation, standard library and compiler.' } },
   { path: '/code-of-conduct', name: 'code', component: () => import('./views/CodeOfConduct.vue'), meta: { title: 'Julenour Code of Conduct', desc: 'The standard of behavior we expect from everyone in the Jule community.' } },

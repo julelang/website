@@ -7,10 +7,6 @@ const year = new Date().getFullYear();
 const cols = ["Learn", "Project", "Community"].map((t) =>
   groups.find((g) => g.title === t)
 );
-cols[1] = {
-  title: "Project",
-  items: [...cols[1].items, ...groups.find((g) => g.title === "Tools").items],
-};
 </script>
 
 <template>
